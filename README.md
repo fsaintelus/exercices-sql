@@ -1,6 +1,6 @@
 # Exercices SQL – Data Analyst / Data Scientist
 
-Un exercice par jour pour entretenir et approfondir mes compétences en **SQL**, avec pour chaque solution une courte explication de la logique utilisée.
+Un exercice par jour pour entretenir mes compétences en **SQL**, avec pour chaque solution une courte explication de la logique utilisée.
 
 **Source :** [LeetCode – problèmes SQL](https://leetcode.com/problemset/database/)
 
