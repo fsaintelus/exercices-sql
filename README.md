@@ -1,6 +1,6 @@
 # Exercices SQL – Data Analyst / Data Scientist
 
-Un exercice par jour pour entretenir mes compétences en **SQL**, avec pour chaque solution une courte explication de la logique utilisée.
+Un exercice par jour pour entretenir mes compétences en **SQL**.
 
 **Source :** [LeetCode – problèmes SQL](https://leetcode.com/problemset/database/)
 
@@ -16,8 +16,8 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 
 | N° | Exercice | Notion | Niveau | Fait |
 |---|---|---|---|---|
-| 1 | LeetCode 570 – Managers with at Least 5 Direct Reports | `GROUP BY` + `HAVING` | Medium | ⬜ |
-| 2 | LeetCode 1934 – Confirmation Rate | Taux conditionnel (`CASE`) | Medium | ⬜ |
+| 1 | LeetCode 570 – Managers with at Least 5 Direct Reports | `GROUP BY` + `HAVING` | Medium | ✅ |
+| 2 | LeetCode 1934 – Confirmation Rate | (`CTE`) | Medium | ✅ |
 | 3 | LeetCode 176 – Second Highest Salary | Sous-requête | Medium | ⬜ |
 | 4 | LeetCode 1164 – Product Price at a Given Date | Sous-requête / CTE | Medium | ⬜ |
 | 5 | LeetCode 1045 – Customers Who Bought All Products | Division relationnelle | Medium | ⬜ |
@@ -32,7 +32,6 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 | 14 | LeetCode 550 – Game Play Analysis IV | Rétention à J+1 | Medium | ⬜ |
 | 15 | LeetCode 1174 – Immediate Food Delivery II | Première commande, taux | Medium | ⬜ |
 
-**Progression :** exercices 1 et 2 agrégations et taux · 3 à 7 sous-requêtes, CTE et `CASE` · 8 à 13 fonctions de fenêtre · 14 et 15 cas métier (rétention, première commande).
 
 ## Notions maîtrisées
 
