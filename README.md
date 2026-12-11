@@ -1,6 +1,6 @@
 # Exercices SQL – Data Analyst / Data Scientist
 
-Un exercice par jour pour entretenir et approfondir mes compétences en **SQL**, avec pour chaque solution une courte explication de la logique utilisée.
+Un exercice par jour pour entretenir mes compétences en **SQL**.
 
 **Source :** [LeetCode – problèmes SQL](https://leetcode.com/problemset/database/)
 
@@ -16,9 +16,9 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 
 | N° | Exercice | Notion | Niveau | Fait |
 |---|---|---|---|---|
-| 1 | LeetCode 570 – Managers with at Least 5 Direct Reports | `GROUP BY` + `HAVING` | Medium | ⬜ |
-| 2 | LeetCode 1934 – Confirmation Rate | Taux conditionnel (`CASE`) | Medium | ⬜ |
-| 3 | LeetCode 1193 – Monthly Transactions I | Agrégation par mois + `CASE` | Medium | ⬜ |
+| 1 | LeetCode 570 – Managers with at Least 5 Direct Reports | `GROUP BY` + `HAVING` | Medium | ✅ |
+| 2 | LeetCode 1934 – Confirmation Rate | (`CTE`) | Medium | ✅ |
+| 3 | LeetCode 1193 – Monthly Transactions I | Agrégation par mois + `CASE` | Medium | ✅ |
 | 4 | LeetCode 1174 – Immediate Food Delivery II | Première commande, taux | Medium | ⬜ |
 | 5 | LeetCode 550 – Game Play Analysis IV | Rétention à J+1 | Medium | ⬜ |
 | 6 | LeetCode 1070 – Product Sales Analysis III | Première année par produit (`MIN`) | Medium | ⬜ |
@@ -34,8 +34,6 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 | 16 | LeetCode 585 – Investments in 2016 | Sous-requêtes / `COUNT` par groupe | Medium | ⬜ |
 | 17 | LeetCode 185 – Department Top Three Salaries | Top N par groupe | Hard | ⬜ |
 | 18 | LeetCode 176 – Second Highest Salary | Sous-requête | Medium | ⬜ |
-
-**Progression :** ordre du plan LeetCode SQL 50 · 1 et 2 jointures · 3 à 5 agrégations · 6 et 7 tri et regroupement · 8 à 11 sélections et jointures avancées · 12 à 17 sous-requêtes · 18 fonctions avancées.
 
 ## Notions maîtrisées
 
