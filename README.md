@@ -20,7 +20,7 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 | 2 | LeetCode 1934 – Confirmation Rate | (`CTE`) | Medium | ✅ |
 | 3 | LeetCode 1193 – Monthly Transactions I | Agrégation par mois + `CASE` | Medium | ✅ |
 | 4 | LeetCode 1174 – Immediate Food Delivery II | Première commande, taux | Medium | ✅  |
-| 5 | LeetCode 550 – Game Play Analysis IV | Rétention à J+1 | Medium | ⬜ |
+| 5 | LeetCode 550 – Game Play Analysis IV | Rétention à J+1 | Medium | ✅ |
 | 6 | LeetCode 1070 – Product Sales Analysis III | Première année par produit (`MIN`) | Medium | ⬜ |
 | 7 | LeetCode 1045 – Customers Who Bought All Products | Division relationnelle | Medium | ⬜ |
 | 8 | LeetCode 180 – Consecutive Numbers | `LAG` / `LEAD` | Medium | ⬜ |
