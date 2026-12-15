@@ -1,7 +1,7 @@
 -- Source : LeetCode 1174 – Immediate Food Delivery II (Medium)
 -- Énoncé : parmi les premières commandes de chaque client, calculer le pourcentage
 --          de livraisons immédiates (date souhaitée = date de commande), arrondi à 2 décimales.
--- Notion : identifier la première commande (MIN ou fonction de fenêtre), moyenne d'une condition
+-- Notion : identifier la première commande (ROW_NUMBER)
 
 -- Write your PostgreSQL query statement below
 with temp_table as (
