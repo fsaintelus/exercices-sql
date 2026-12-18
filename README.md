@@ -35,10 +35,10 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 | 17 | LeetCode 185 – Department Top Three Salaries | Top N par groupe | Hard | ⬜ |
 | 18 | LeetCode 176 – Second Highest Salary | Sous-requête | Medium | ⬜ |
 
-## Notions maîtrisées
+## Notions pratiquées
 
-- [ ] Jointures (`INNER`, `LEFT`, anti-jointure, auto-jointure)
-- [ ] Agrégations (`GROUP BY`, `HAVING`, ratios)
-- [ ] Sous-requêtes et CTE (`WITH`)
-- [ ] Fonctions de fenêtre (`RANK`, `DENSE_RANK`, `LAG`, `LEAD`, sommes cumulées)
-- [ ] Cas métier : rétention, utilisateurs actifs, taux de conversion
+- [✅] Jointures (`INNER`, `LEFT`, anti-jointure, auto-jointure)
+- [✅] Agrégations (`GROUP BY`, `HAVING`, ratios)
+- [✅] Sous-requêtes et CTE (`WITH`)
+- [✅] Fonctions de fenêtre (`RANK`, `DENSE_RANK`, `LAG`, `LEAD`, sommes cumulées)
+- [✅] Cas métier : rétention, utilisateurs actifs, taux de conversion
