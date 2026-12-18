@@ -24,7 +24,7 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 | 6 | LeetCode 1070 – Product Sales Analysis III | Première année par produit (`DENSE_RANK`) | Medium | ✅ |
 | 7 | LeetCode 1045 – Customers Who Bought All Products | Division relationnelle (sous-requête scalaire dans `HAVING`) | Medium | ✅ |
 | 8 | LeetCode 180 – Consecutive Numbers | `LAG` / `LEAD` | Medium | ✅ |
-| 9 | LeetCode 1164 – Product Price at a Given Date | Sous-requête / CTE | Medium | ⬜ |
+| 9 | LeetCode 1164 – Product Price at a Given Date | Sous-requête / CTE | Medium | ✅ |
 | 10 | LeetCode 1204 – Last Person to Fit in the Bus | Somme cumulée | Medium | ⬜ |
 | 11 | LeetCode 1907 – Count Salary Categories | `CASE` + `UNION` | Medium | ⬜ |
 | 12 | LeetCode 626 – Exchange Seats | `LAG` / `LEAD` | Medium | ⬜ |
