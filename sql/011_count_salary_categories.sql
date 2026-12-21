@@ -1,7 +1,7 @@
 
 -- Source : LeetCode 1907 – Count Salary Categories (Medium)
 -- Énoncé : compter les comptes par catégorie de revenu (Low < 20 000, Average de 20 000 à 50 000, High > 50 000), en affichant les 3 catégories même vides.
--- Notion : somme conditionnelle (SUM + CASE) et UNION pour garantir chaque ligne
+-- Notion : somme conditionnelle (COUNT + FILTER) et UNION pour garantir chaque ligne
 
 
 
