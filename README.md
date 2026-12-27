@@ -27,7 +27,7 @@ Chaque fichier commence par la source, l'énoncé résumé et la notion travaill
 | 9 | LeetCode 1164 – Product Price at a Given Date | Sous-requête / CTE | Medium | ✅ |
 | 10 | LeetCode 1204 – Last Person to Fit in the Bus | Somme cumulée | Medium | ✅ |
 | 11 | LeetCode 1907 – Count Salary Categories | `FILTER` + `UNION` | Medium | ✅ |
-| 12 | LeetCode 626 – Exchange Seats | `LAG` / `LEAD` | Medium | ⬜ |
+| 12 | LeetCode 626 – Exchange Seats | `LAG` / `LEAD` | Medium |  ✅ |
 | 13 | LeetCode 1341 – Movie Rating | `UNION ALL` + tri et `LIMIT` | Medium | ⬜ |
 | 14 | LeetCode 1321 – Restaurant Growth | Moyenne mobile | Medium | ⬜ |
 | 15 | LeetCode 602 – Friend Requests II: Who Has the Most Friends | `UNION ALL` + comptage | Medium | ⬜ |
